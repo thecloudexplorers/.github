@@ -8,5 +8,4 @@ Our vision: ideas don’t just get shared, they evolve. You put something forwar
 
 - [Mike Beerman - bearman.nl](https://bearman.nl/)
 - [Jev Suchoi - devjev.nl](https://www.devjev.nl/)
-- [Wesley Camargo - camargo-wes.medium.com](https://camargo-wes.medium.com/)
 - [Rutger Putter - blog.prutser.net](https://blog.prutser.net/)
