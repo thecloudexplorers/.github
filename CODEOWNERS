@@ -35,4 +35,4 @@
 # The `docs/*` pattern will match files like
 # `docs/getting-started.md` but not further nested files like
 # `docs/build-app/troubleshooting.md`.
-docs/*    @thecloudexplorers/tcs-code-owners-documentation
+docs/*    @thecloudexplorers/tce-code-owners-documentation
