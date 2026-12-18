@@ -1,0 +1,38 @@
+# Each line is a file pattern followed by one or more owners.
+# Order is important; the last matching pattern takes the most
+# precedence.
+
+# These owners will be the default owners for everything in
+# the org. Unless a later match takes precedence,
+# @tce-code-owners will be requested for review when someone
+# opens a pull request related to anything no declared on a
+# later matching rule.
+*         @tce-code-owners
+
+# When someone opens a pull request that only modifies
+# PowerShell files, only powershell and not the global
+# owner(s) will be requested for a review.
+*.ps1     @tce-code-owners-powershell
+*.psd1    @tce-code-owners-powershell
+*.psm1    @tce-code-owners-powershell
+
+# When someone opens a pull request that only modifies
+# Azure IaC files, only azure and not the global
+# owner(s) will be requested for a review.
+*.bicep   @tce-code-owners-azure
+
+# When someone opens a pull request that only modifies
+# Pipeline files, only pipelines and not the global
+# owner(s) will be requested for a review.
+*.yml     @tce-code-owners-pipelines
+*.yaml    @tce-code-owners-pipelines
+
+# When someone opens a pull request that only modifies
+# Nix files, only powershell and not the global owner(s)
+# will be requested for a review.
+*.nix     @tce-code-owners-nix
+
+# The `docs/*` pattern will match files like
+# `docs/getting-started.md` but not further nested files like
+# `docs/build-app/troubleshooting.md`.
+docs/*    @tcs-code-owners-documentation
