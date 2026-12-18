@@ -4,35 +4,35 @@
 
 # These owners will be the default owners for everything in
 # the org. Unless a later match takes precedence,
-# @tce-code-owners will be requested for review when someone
+# @code-owners will be requested for review when someone
 # opens a pull request related to anything no declared on a
 # later matching rule.
-*         @thecloudexplorers/tce-code-owners
+*         @thecloudexplorers/code-owners
 
 # When someone opens a pull request that only modifies
 # PowerShell files, only powershell and not the global
 # owner(s) will be requested for a review.
-*.ps1     @thecloudexplorers/tce-code-owners-powershell
-*.psd1    @thecloudexplorers/tce-code-owners-powershell
-*.psm1    @thecloudexplorers/tce-code-owners-powershell
+*.ps1     @thecloudexplorers/code-owners-powershell
+*.psd1    @thecloudexplorers/code-owners-powershell
+*.psm1    @thecloudexplorers/code-owners-powershell
 
 # When someone opens a pull request that only modifies
 # Azure IaC files, only azure and not the global
 # owner(s) will be requested for a review.
-*.bicep   @thecloudexplorers/tce-code-owners-azure
+*.bicep   @thecloudexplorers/code-owners-azure
 
 # When someone opens a pull request that only modifies
 # Pipeline files, only pipelines and not the global
 # owner(s) will be requested for a review.
-*.yml     @thecloudexplorers/tce-code-owners-pipelines
-*.yaml    @thecloudexplorers/tce-code-owners-pipelines
+*.yml     @thecloudexplorers/code-owners-pipelines
+*.yaml    @thecloudexplorers/code-owners-pipelines
 
 # When someone opens a pull request that only modifies
 # Nix files, only powershell and not the global owner(s)
 # will be requested for a review.
-*.nix     @thecloudexplorers/tce-code-owners-nix
+*.nix     @thecloudexplorers/code-owners-nix
 
 # The `docs/*` pattern will match files like
 # `docs/getting-started.md` but not further nested files like
 # `docs/build-app/troubleshooting.md`.
-docs/*    @thecloudexplorers/tce-code-owners-documentation
+docs/*    @thecloudexplorers/code-owners-documentation
